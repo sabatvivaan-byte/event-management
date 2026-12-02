@@ -14,15 +14,9 @@ export function HeroSection() {
       <ResponsiveImage className="hero__image" src={heroImage.src} alt={heroImage.alt} preload />
       <div className="hero__veil" />
       <div className="hero__content container">
-        <motion.p className="eyebrow hero__eyebrow" initial={reducedMotion ? false : { opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.1 }}>
-          The art of celebration
-        </motion.p>
         <motion.h1 id="hero-title" initial={reducedMotion ? false : { opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.9, delay: 0.2 }}>
           Creating moments<br />that <em>last forever.</em>
         </motion.h1>
-        <motion.p className="hero__description" initial={reducedMotion ? false : { opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, delay: 0.38 }}>
-          Thoughtful planning, extraordinary creativity and calm, considered execution—for celebrations that feel entirely your own.
-        </motion.p>
         <motion.div className="hero__actions" initial={reducedMotion ? false : { opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.65, delay: 0.5 }}>
           <Link className="button button--light" to="/our-events">Explore our events <ArrowRight size={16} aria-hidden="true" /></Link>
           <Link className="button button--text-light" to="/contact">Plan your celebration <ArrowRight size={16} aria-hidden="true" /></Link>
