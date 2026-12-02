@@ -389,7 +389,7 @@ svg { flex: 0 0 auto; }
 .contact-details strong { font-size: 12px; font-weight: 600; }
 .contact-details > a > svg { color: var(--antique); }
 .contact-sidebar__note { max-width: 320px; margin: 21px 0; color: var(--muted); font-size: 11px; line-height: 1.7; }
-.contact-form-wrap { border: 1px solid rgba(36, 33, 30, 0.1); padding: clamp(24px, 4vw, 48px); background: var(--ivory); }
+.contact-form-wrap { overflow: hidden; border: 1px solid rgba(36, 33, 30, 0.1); border-radius: 24px; padding: clamp(24px, 4vw, 48px); background: var(--ivory); }
 .enquiry-form { width: 100%; }
 .form-intro h2 { font-size: clamp(40px, 4.5vw, 57px); }
 .form-intro > p:last-child { margin: 15px 0 27px; color: var(--muted); font-size: 13px; }
@@ -397,13 +397,13 @@ svg { flex: 0 0 auto; }
 .form-field { display: flex; flex-direction: column; gap: 8px; min-width: 0; }
 .form-field > span { color: #5f584f; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
 .form-field b { color: var(--antique); }
-.form-field input, .form-field select, .form-field textarea { width: 100%; min-height: 46px; border: 1px solid rgba(36, 33, 30, 0.18); border-radius: 0; padding: 11px 12px; background: transparent; color: var(--ink); font-size: 16px; outline: none; transition: border-color 160ms ease, background 160ms ease; }
+.form-field input, .form-field select, .form-field textarea { width: 100%; min-height: 46px; border: 1px solid rgba(36, 33, 30, 0.18); border-radius: 12px; padding: 11px 14px; background: transparent; color: var(--ink); font-size: 16px; outline: none; transition: border-color 160ms ease, background 160ms ease; }
 .form-field input:focus, .form-field select:focus, .form-field textarea:focus { border-color: var(--antique); background: white; }
 .form-field input::placeholder, .form-field textarea::placeholder { color: #a19a90; }
 .form-field select { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--antique) 50%), linear-gradient(135deg, var(--antique) 50%, transparent 50%); background-position: calc(100% - 15px) 20px, calc(100% - 11px) 20px; background-repeat: no-repeat; background-size: 4px 4px, 4px 4px; }
 .form-field textarea { min-height: 110px; resize: vertical; }
 .form-field--wide { grid-column: 1 / -1; }
-.form-feedback { margin: 17px 0 0; padding: 11px 13px; font-size: 12px; line-height: 1.65; }
+.form-feedback { margin: 17px 0 0; border-radius: 12px; padding: 11px 13px; font-size: 12px; line-height: 1.65; }
 .form-feedback--error { background: #f7e8e2; color: #743d2d; }
 .form-feedback--notice { background: #efe7d9; color: #59492f; }
 .form-feedback--success { background: #e8efe5; color: #38513c; }
@@ -431,7 +431,7 @@ svg { flex: 0 0 auto; }
 .date-picker legend { color: #5f584f; font-size: 11px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
 .date-picker legend span { font-weight: 500; }
 .date-picker > p { margin: 8px 0 12px; color: var(--muted); font-size: 12px; line-height: 1.6; }
-.date-picker__calendar { max-width: 370px; border: 1px solid var(--rule); padding: 14px; background: #fff; }
+.date-picker__calendar { max-width: 370px; border: 1px solid var(--rule); border-radius: 16px; padding: 14px; background: #fff; }
 .date-picker__heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
 .date-picker__heading strong { font-size: 13px; font-weight: 700; }
 .date-picker__heading button, .date-picker__grid button { display: grid; min-width: 38px; min-height: 38px; place-items: center; border: 0; background: transparent; cursor: pointer; }
