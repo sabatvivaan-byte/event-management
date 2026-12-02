@@ -68,10 +68,9 @@ svg { flex: 0 0 auto; }
 .nav-shell { display: flex; width: min(100% - 64px, 1440px); height: 88px; align-items: center; justify-content: space-between; gap: 26px; margin-inline: auto; }
 .brand-mark { display: inline-flex; flex: 0 0 auto; align-items: center; gap: 10px; color: var(--ink); }
 .brand-mark--light { color: white; }
-.brand-mark__symbol { display: grid; width: 39px; height: 39px; place-items: center; color: var(--antique); }
-.brand-mark--light .brand-mark__symbol { color: var(--gold); }
-.brand-mark__symbol svg { width: 38px; height: 38px; stroke: currentColor; stroke-width: 1; }
-.brand-mark__symbol circle { fill: currentColor; stroke: none; }
+.brand-mark__symbol { display: grid; width: 48px; height: 48px; flex: 0 0 auto; place-items: center; }
+.brand-mark__symbol img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.brand-mark--light .brand-mark__symbol { border-radius: 50%; background: rgba(250, 248, 243, 0.92); padding: 4px; }
 .brand-mark__type { display: flex; flex-direction: column; align-items: flex-start; line-height: 1; }
 .brand-mark__name { font-family: var(--display); font-size: 23px; font-weight: 500; letter-spacing: -0.035em; }
 .brand-mark__subline { margin-top: 5px; font-size: 10px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; }
@@ -480,8 +479,7 @@ svg { flex: 0 0 auto; }
   .section--tight { padding: 58px 0; }
   .nav-shell { width: calc(100% - 36px); height: 72px; gap: 12px; }
   .brand-mark { gap: 7px; }
-  .brand-mark__symbol { width: 32px; height: 32px; }
-  .brand-mark__symbol svg { width: 32px; height: 32px; }
+.brand-mark__symbol { width: 40px; height: 40px; }
   .brand-mark__name { font-size: 20px; }
   .brand-mark__subline { font-size: 10px; }
   .desktop-nav, .header-cta { display: none; }
