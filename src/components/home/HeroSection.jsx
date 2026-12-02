@@ -3,8 +3,8 @@ import { Link } from "react-router-dom"
 import { motion, useReducedMotion } from "framer-motion"
 import { ResponsiveImage } from "../common/ResponsiveImage"
 const heroImage = {
-  src: "/images/hero-outdoor-stage.png",
-  alt: "Outdoor celebration stage with a red and white rose wall, crystal chandeliers and red carpeted steps",
+  src: "/images/hero-dusk-stage.png",
+  alt: "Outdoor wedding stage at dusk with a pink and red floral backdrop, golden seating, swan sculptures and a patterned carpet aisle",
 }
 
 export function HeroSection() {
