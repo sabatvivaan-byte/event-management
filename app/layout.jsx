@@ -5,7 +5,11 @@ export const metadata = {
   description:
     "Personalised, stress-free weddings and destination celebrations by Yashraj Events, based in Pune.",
   icons: {
-    icon: "/favicon.svg",
+    icon: [
+      { url: "/favicon.png", sizes: "48x48", type: "image/png" },
+      { url: "/icon.png", sizes: "512x512", type: "image/png" },
+    ],
+    apple: "/apple-icon.png",
   },
   openGraph: {
     type: "website",
