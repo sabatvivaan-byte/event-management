@@ -2,9 +2,10 @@ import { ArrowDown, ArrowRight } from "lucide-react"
 import { Link } from "react-router-dom"
 import { motion, useReducedMotion } from "framer-motion"
 import { ResponsiveImage } from "../common/ResponsiveImage"
-import { ENQUIRY_INSPIRATION } from "../../data/enquiry-inspiration"
-
-const heroImage = ENQUIRY_INSPIRATION[5]
+const heroImage = {
+  src: "/images/hero-outdoor-stage.png",
+  alt: "Outdoor celebration stage with a red and white rose wall, crystal chandeliers and red carpeted steps",
+}
 
 export function HeroSection() {
   const reducedMotion = useReducedMotion()
